@@ -1,0 +1,1 @@
+In general the temperature in Berkeley increases in the next 7 days. We can see that although the lowest temp its somewhat similar, it still increases. The biggest difference is in the peak temperature where it increases a lot more noticeably in the next 7 days.
